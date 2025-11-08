@@ -1,5 +1,5 @@
 import React from "react";
-import WorkImage from '../assets/ii.jpg';
+import WorkImage from '../assets/ii.jpggit ';
 
 export default function WorkplaceSection() {
   return (
